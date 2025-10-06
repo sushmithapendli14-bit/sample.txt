@@ -1,0 +1,38 @@
+*{ margin: 0px;
+   padding: 0px;
+}
+
+.parent{
+    border: 2px solid black;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center ;
+    background-color: black;
+    color: white;
+    
+   .child1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 500px;
+    height: auto;
+   }
+     
+    
+   
+}
+
+
+
+}
+
+   
+    
+   
+
+
+ 
+
+
+

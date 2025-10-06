@@ -1,0 +1,53 @@
+*{
+    margin: 0px;
+    border: 0px;
+}
+.parent{
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    height: 80px;
+    display: flex;
+    width: auto;
+    justify-content:space-between;
+    align-items: center;
+}
+.child1{
+    display: flex;
+    justify-content: space-between;
+    width: 550px;
+    text-align: center;
+}
+h1{ font-size: 50px;
+    padding: 20px;
+
+}
+.parent2{
+   
+display: flex;
+justify-content: center;
+text-align: center;
+align-items: center;
+width: 100vw;
+height: 80vh;
+}
+.child-left{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    height: 50%;
+}
+.child-right{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    height: 50%;
+}
+img{
+    width: 50vw;
+    height: 50vh;
+}
