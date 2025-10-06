@@ -1,0 +1,103 @@
+.parent{
+    background-color: white;
+    color: black;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 50px;
+}
+.child-left{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 50px ;
+   
+    align-items: center;
+    gap: 50px;
+   
+
+
+}
+.child-right{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-right: 50px;
+    
+}
+button{
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+   
+
+
+}
+   
+  
+
+    
+    
+  
+ 
+ 
+.parent1{
+ 
+    text-align: center;
+   
+     font-size: large; 
+   
+}  
+
+.ch2{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    padding-left: 50px;
+   
+ 
+} 
+button1{
+   
+    background-color:black;
+    color: white;
+    border-radius: 20px;
+    /* padding-left: 50px; */
+    /* border: 1px solid black; */
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+   
+
+}  
+.parent2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 100px;
+    align-items: center;
+}
+.container{
+    padding: 20px 50px 0px 50px;
+    /* border-radius: 20px; */
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    
+   
+}
+.container1{
+    padding: 5px 5px 5px 5px;
+    margin-left: 35px;
+    margin-right: 45px;
+    display: flex;
+    justify-content: space-between;  
+    /* gap: 100px; */
+    
+    
+} 
+
+
